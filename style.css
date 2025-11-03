@@ -1,0 +1,430 @@
+:root {
+    --primary-color: navy; 
+    --secondary-color: red; 
+    --text-color: white; 
+    --btn-color: red;
+    --btn-hover: red;
+    --card-bg: mediumslateblue;
+    --footer-bg: red;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    display: flex;
+    flex-direction: column;
+    min-height: 70vh;
+    background-color: blue;
+    color: var(--text-color);
+    line-height:2;
+}
+
+main, .about-section, .gallery-section, .contact-section, .hero {
+    flex: 1;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 50px;
+    background-color: red;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.logo {
+    font-size: 2.0rem;
+    font-weight: bold;
+}
+
+.logo-red {
+    color: blue;
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+}
+
+nav ul li {
+    margin-left: 30px;
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: var(--text-color);
+    font-weight: bold;
+    transition: color 0.3s;
+}
+
+nav ul li a:hover,
+nav ul li a.active {
+    color: blue;
+}
+ 
+.top-search {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    margin-top: 20px;
+}
+
+.top-search input {
+    padding: 10px;
+    width: 250px;
+    border: 2px solid red;
+    border-radius: 5px;
+    outline: none;
+}
+
+.top-search button {
+    padding: 10px 20px;
+    border: 2px solid red;
+    background-color: transparent;
+    color: red;
+    cursor: pointer;
+    border-radius: 5px;
+    transition: 0.3s;
+}
+
+.top-search button:hover {
+    background-color: red;
+    color: white;
+}
+
+
+#homeSearchBtn {
+    padding: 6px 12px;
+    border: 2px solid red;
+    background-color: transparent;
+    color: red;
+    font-weight: bold;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+#homeSearchBtn:hover {
+    background-color: blue;
+    color: white;
+}
+
+.burger {
+    display: none;
+    cursor: pointer;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.burger div {
+    width: 25px;
+    height: 3px;
+    background-color: var(--text-color);
+}
+
+
+.hero {
+    height: 300vh;
+    background: url('images/zee (43).jpg') no-repeat center center/cover;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 0 20px;
+    margin-bottom: 50px;
+}
+
+.hero h1 {
+    font-size: 5rem;
+    margin-bottom: 20px;
+}
+
+.hero p {
+    font-size: 1.2rem;
+    margin-bottom: 30px;
+}
+
+.btn {
+    background-color: var(--btn-color);
+    color: var(--text-color);
+    padding: 12px 25px;
+    text-decoration: none;
+    border-radius: 5px;
+    transition: background 0.3s;
+    cursor: pointer;
+}
+
+.btn:hover {
+    background-color: var(--btn-hover);
+}
+
+
+.about-section {
+    padding: 80px 20px;
+    text-align: center;
+}
+
+.about-section h1 {
+    font-size: 2.5rem;
+    margin-bottom: 20px;
+    color: var(--secondary-color);
+}
+
+.about-section p {
+    max-width: 700px;
+    margin: 0 auto 20px auto;
+    font-size: 1.1rem;
+}
+
+.gallery-section {
+    padding: 80px 20px;
+    text-align: center;
+}
+
+.gallery-section h1 {
+    font-size: 2.5rem;
+    margin-bottom: 30px;
+    color: var(--secondary-color);
+}
+
+#searchInput {
+    padding: 10px 15px;
+    width: 250px;
+    border-radius: 5px;
+    border: 2px solid var(--secondary-color);
+    margin-bottom: 40px;
+    font-size: 1rem;
+}
+#searchBtn {
+    padding: 8px 16px;
+    border: 2px solid red;   /* Red outline */
+    background-color: transparent;
+    color: red;
+    font-weight: bold;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+#searchBtn:hover {
+    background-color: red;
+    color: white;
+}
+
+
+.gallery-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 30px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+
+.card {
+    background-color: var(--card-bg);
+    border: 2px solid var(--secondary-color);
+    border-radius: 10px;
+    overflow: hidden;
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.card img {
+    width: 100%;
+    height: 210px;
+    object-fit: cover;
+    display: block;
+}
+
+
+.card:hover {
+    transform: scale(1.05);
+    box-shadow: 0 10px 20px rgba(0,0,0,0.5);
+}
+
+.download-btn {
+    display: block;
+    width: 80%;
+    margin: 15px auto 20px auto;
+    padding: 10px 0;
+    background-color: var(--btn-color);
+    color: var(--text-color);
+    border: none;
+    border-radius: 5px;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: background 0.3s;
+}
+
+.download-btn:hover {
+    background-color: var(--btn-hover);
+}
+
+
+.gallery-slideshow {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    flex-wrap: wrap;
+    margin-top: 30px;
+}
+
+.slide-container {
+    width: 300px;
+    height: 200px;
+    position: relative;
+}
+
+.slide {
+    display: none;
+    width: 100%;
+    height: 100%;
+    text-align: center;
+}
+
+.slide.active {
+    display: block;
+}
+
+.slide img {
+    width: 60%;
+    height: 200px;
+    object-fit: cover;
+    border: 2px solid var(--secondary-color);
+    border-radius: 10px;
+}
+
+.prev-btn, .next-btn {
+    background-color: var(--btn-color);
+    color: var(--text-color);
+    border: none;
+    padding: 10px 15px;
+    cursor: pointer;
+    border-radius: 5px;
+    font-weight: bold;
+    transition: background 0.3s;
+}
+
+.prev-btn:hover, .next-btn:hover {
+    background-color: var(--btn-hover);
+}
+
+
+.contact-section {
+    padding: 80px 20px;
+    text-align: center;
+}
+
+.contact-info {
+    margin-bottom: 30px;
+}
+
+.contact-info a {
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+    color: var(--secondary-color);
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.contact-info a:hover {
+    text-decoration: none;
+}
+
+.contact-section form {
+    max-width: 500px;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.contact-section input,
+.contact-section textarea {
+    padding: 10px 15px;
+    border-radius: 5px;
+    border: 2px solid var(--secondary-color);
+    font-size: 1rem;
+    resize: none;
+}
+
+.contact-section button {
+    padding: 12px 0;
+    background-color: var(--btn-color);
+    color: var(--text-color);
+    border: none;
+    border-radius: 5px;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: background 0.3s;
+}
+
+.contact-section button:hover {
+    background-color: var(--btn-hover);
+}
+
+footer {
+    background-color: var(--footer-bg);
+    text-align: center;
+    padding: 30px 20px;
+    margin-top: auto;
+    color: white;
+}
+
+footer p {
+    margin-bottom: 10px;
+}
+
+.footer-links a {
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.footer-links a:hover {
+    text-decoration: none;
+}
+
+
+@media screen and (max-width: 768px) {
+    nav ul {
+        position: absolute;
+        right: 0;
+        height: 100vh;
+        top: 0;
+        background-color: var(--primary-color);
+        flex-direction: column;
+        width: 200px;
+        transform: translateX(100%);
+        transition: transform 0.3s ease-in;
+        padding-top: 60px;
+    }
+
+    nav ul.active {
+        transform: translateX(0);
+    }
+
+    nav ul li {
+        margin: 20px 0;
+    }
+
+    .burger {
+        display: flex;
+    }
+
+    #searchInput {
+        width: 80%;
+    }
+}
